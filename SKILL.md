@@ -1,11 +1,11 @@
 ---
 name: academic-research
-description: Create comprehensive academic research notes with deep literature coverage. Auto-detects language (EN prompt→EN output, TR prompt→TR output). Supports Obsidian markdown and PDF. Performs 8-15 iterative search cycles with 25-50+ sources for comprehensive coverage. Uses footnote citations and visual overviews.
+description: "Create comprehensive academic research notes with deep literature coverage. Auto-detects language (EN prompt→EN output, TR prompt→TR output). Supports Obsidian markdown and PDF output. Performs 8-15 iterative search cycles gathering 25-50+ sources with footnote citations and visual overviews. Use when the user asks for a literature review, research summary, annotated bibliography, scholarly source survey, academic notes, or wants to explore peer-reviewed research on a topic."
 ---
 
 # Academic Research Skill
 
-Deep literature research with 25-50+ sources through iterative search cycles.
+Deep literature research with 25-50+ sources through iterative search cycles. Produces structured academic notes in Obsidian markdown or PDF with footnote citations, visual overviews, and source quality tracking.
 
 ## Workflow
 
@@ -52,12 +52,22 @@ State suggestion, proceed unless user objects.
 6. Document effective vs. ineffective strategies
 7. Repeat until comprehensive coverage
 
-**Research Behaviors:**
+**Research Behaviors (with example queries for "cognitive load theory in e-learning"):**
 - **Cycle 1-2:** Broad searches → Key concepts, seminal works, major authors
+  - `"cognitive load theory" systematic review`
+  - `cognitive load e-learning meta-analysis`
 - **Cycle 3-5:** Targeted searches → High-impact papers, meta-analyses, reviews
+  - `"intrinsic extraneous germane" cognitive load measurement`
+  - `cognitive load theory instructional design RCT`
 - **Cycle 6-8:** Gap filling → Missing perspectives, alternative views, contradictions
+  - `cognitive load theory criticism limitations`
+  - `cognitive load vs self-regulated learning`
 - **Cycle 9-11:** Cross-validation → Verify contested claims, find consensus
+  - `germane cognitive load debate validity`
 - **Cycle 12+:** Final sweep → Recent work, emerging trends, practical applications
+  - `cognitive load AI adaptive learning 2023 2024`
+
+**Checkpoint after Cycle 3:** Verify minimum source threshold met (Focused: 6+, Comprehensive: 12+, Deep: 20+). If not met, broaden search terms before proceeding.
 
 **Source Diversity Targets:**
 - **Types:** 60%+ peer-reviewed articles, 10-15% meta-analyses/reviews, 5-10% books, rest varied
@@ -102,7 +112,16 @@ State suggestion, proceed unless user objects.
 | Deep | 40-50+ | 12-15+ | 65%+ | 3+ | 3+ |
 | Synthesis | 15-25 | 6-9 | 55%+ | 3+ | 1+ |
 
-### 4. Present Output
+### 4. Validate Output
+
+Before presenting, verify:
+- ✓ Footnote count matches citation list (every `[^N]` has a corresponding `[^N]: ...`)
+- ✓ Source count meets mode minimum (see Quality Standards table)
+- ✓ High-impact source percentage meets threshold
+- ✓ No duplicate citations
+- ✓ All referenced files/templates exist
+
+### 5. Present Output
 
 1. Brief summary (2-3 sentences of key findings)
 2. Share file via present_files
@@ -111,7 +130,7 @@ State suggestion, proceed unless user objects.
 5. List: suggested next research steps
 6. If Obsidian: mention related notes linked
 
-### 5. Continue Research
+### 6. Continue Research
 
 If user says "continue", "expand", or "more sources":
 1. Load existing note
@@ -132,28 +151,6 @@ Track and report in note:
 - Geographic coverage (countries/regions)
 - Methodological diversity (RCT, meta, qualitative, etc.)
 - Perspective balance (supporting/critical/alternative)
-
-## Key Features
-
-**Deep Coverage:**
-- 8-15 iterative search cycles
-- 25-50+ sources (comprehensive/deep modes)
-- Multiple perspectives required
-- Gap identification and filling
-- Cross-validation of claims
-
-**Smart Integration:**
-- Auto language detection
-- Format choice (Obsidian/PDF)
-- Optional vault search
-- Footnote citations
-- Visual overviews
-
-**Quality Tracking:**
-- Source diversity metrics
-- Confidence scoring (⭐1-5)
-- Research cycle documentation
-- Methodology notes
 
 ## References
 
